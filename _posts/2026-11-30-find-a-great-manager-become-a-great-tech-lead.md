@@ -2,9 +2,9 @@
 layout: post
 title: Find a great manager, become a great tech lead
 subtitle: Advice to people just starting in Software Engineering
-date: 2026-10-30
+date: 2026-11-30
 ---
-I've had the chance to speak with a few early-career software engineers through [office hours](XYZ)(FILL IN) and various presentations I've made to undergrads (FILL IN). There's both an implicit and explicit sense of "what career advice do you have for a 0-year software engineer?" that I wish I could speak to with conviction. The truth is no one knows, and anyone who claims to is selling you snake oil. But nonetheless, given how the practice of software engineering is changing in the face of agents (FILL IN), there's practical steps I think junior engineers can take to get the type of experience they need for this new world. Two previous blog posts on FILL IN and FILL IN give those practical steps, so in this blog post, I want to try to boil it down to two higher-level things to optimize for. In a single phrase, what I think you should optimize for with 0-2 years of experience is:
+I've had the chance to speak with a few early-career software engineers through [office hours](https://blog.marcua.net/2026/06/25/office-hours) and various [presentations I've made to undergrads](https://blog.marcua.net/2026/04/08/ai-agent-revolution-junior-software-engineers). There's both an implicit and explicit sense of "what career advice do you have for a 0-year software engineer?" that I wish I could speak to with conviction. The truth is no one knows, and anyone who claims to is selling you snake oil. But nonetheless, given how the practice of software engineering is changing in the face of [agents](https://blog.marcua.net/2026/02/25/four-questions-agents-cant-answer), there's practical steps I think junior engineers can take to get the type of experience they need for this new world. Two previous blog posts on [mentoring junior engineers in the age of coding agents](https://blog.marcua.net/2025/07/21/mentoring-junior-engineers-in-the-age-of-coding-agents) and [junior engineers in the age of AI](https://blog.marcua.net/2026/04/08/ai-agent-revolution-junior-software-engineers) give those practical steps, so in this blog post, I want to try to boil it down to two higher-level things to optimize for. In a single phrase, what I think you should optimize for with 0-2 years of experience is:
 
 Find a great manager, and become a great tech lead.
 
@@ -19,9 +19,9 @@ Managers aren't magicians and can't protect you from companywide and industrywid
 * It seems like we're changing too many things at once here, so let's decide what the top two things to try next are...
 * Here's how [other team/company] is approaching this...
 ## Embrace new responsibilities: Become a great tech lead
-You're 0-2 years out of school and want to get hands-on individual contributorship experience in software engineering. Where should you focus? In (FILL IN), I explained that there are two core skills that senior engineers, and tech leads in particular, have when it comes to code:
-* LABEL FROM BLOG POST. They have to be good at writing up/describing work that they won't be implementing
-* LABEL FROM BLOG POST. They have to be good at reviewing/evaluating work they didn't implement to help ensure the original problem is addressed at a high enough level of quality
+You're 0-2 years out of school and want to get hands-on individual contributorship experience in software engineering. Where should you focus? In [mentoring junior engineers in the age of coding agents](https://blog.marcua.net/2025/07/21/mentoring-junior-engineers-in-the-age-of-coding-agents), I explained that there are two core skills that senior engineers, and tech leads in particular, have when it comes to code:
+* Task definition. They have to be good at writing up/describing work that they won't be implementing
+* Code review. They have to be good at reviewing/evaluating work they didn't implement to help ensure the original problem is addressed at a high enough level of quality
 
 And it turns out that those two skills we previously ascribed to senior engineers are exactly the skills you need in the first few minutes of interacting with a coding agent, regardless of how senior you are!
 
