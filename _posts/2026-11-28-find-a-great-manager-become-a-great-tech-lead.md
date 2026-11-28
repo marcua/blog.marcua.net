@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Find a great manager, become a great tech lead
+title: Find a great manager, and become a great tech lead
 subtitle: Advice to people just starting in software engineering
 date: 2026-11-28
 ---
