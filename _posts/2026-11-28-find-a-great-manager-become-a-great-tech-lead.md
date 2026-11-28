@@ -1,12 +1,12 @@
 ---
 layout: post
-title: Find a great manager, and become a great tech lead
+title: Find a great manager, become a great tech lead
 subtitle: Advice to people just starting in software engineering
 date: 2026-11-28
 ---
 I've had the chance to speak with a few early-career software engineers through [office hours](https://blog.marcua.net/2026/06/25/office-hours) and presentations I've made to undergrads. In these conversations, I tend to receive some version of "what career advice do you have for an early-career software engineer?" that I wish I could speak to with conviction. The truth is that no one knows, and anyone who claims to know is being too confident. Nonetheless, given how [the practice of software engineering is changing in the face of agents](https://blog.marcua.net/2026/02/25/four-questions-agents-cant-answer), there are practical steps I think junior engineers can take to get the type of experience they need for this new world. Two previous blog posts on [mentoring junior engineers in the age of coding agents](https://blog.marcua.net/2025/07/21/mentoring-junior-engineers-in-the-age-of-coding-agents) and [junior engineers in the age of AI](https://blog.marcua.net/2026/04/08/ai-agent-revolution-junior-software-engineers) offer some of those steps, and in this blog post, I'll boil it down to two higher-level goals to optimize for. In a single phrase, what I think you should optimize for in the first few years of your engineering career is:
 
-Find a great manager, and become a great tech lead.
+Find a great manager, become a great tech lead.
 
 This advice could have worked before the era of coding agents, but it's more relevant and time-sensitive today. Given how much change our industry is experiencing, a great manager can help you navigate that change. Additionally, coding agents have put more urgency on the need to define tasks well and critically review code you didn't write, both skills that senior engineers/tech leads previously had years to develop.
 
